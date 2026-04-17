@@ -1,0 +1,23 @@
+## Folder hasil kompilasi (Build)
+bin/
+obj/
+
+## Folder alat bantu Visual Studio & VS Code
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Pangkalan data SQLite (Penting: Kita tidak mahu memuat naik data lokal ke GitHub)
+*.db
+*.db-shm
+*.db-wal
+
+## Fail konfigurasi sensitif atau lokal
+appsettings.Development.json
+.env
+
+## Lain-lain
+dist/
+publish/
